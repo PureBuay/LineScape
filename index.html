@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LineScape - Futuristic Landscaping Solutions</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader-container" id="loader">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-text">Loading</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">LineScape</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">LineScape</h1>
+            <p class="hero-subtitle">Transforming Texas Landscapes for Over 15 Years</p>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">🌿</span>
+                <h3 class="service-title">Landscape Design</h3>
+                <p class="service-description">Custom landscape designs tailored to transform your outdoor space into a
+                    stunning oasis.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">✂️</span>
+                <h3 class="service-title">Lawn Maintenance</h3>
+                <p class="service-description">Professional lawn care services to keep your grass healthy, green, and
+                    perfectly manicured.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🌳</span>
+                <h3 class="service-title">Tree Services</h3>
+                <p class="service-description">Expert tree trimming, removal, and planting to enhance your property's
+                    beauty and safety.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">💧</span>
+                <h3 class="service-title">Irrigation Systems</h3>
+                <p class="service-description">Smart irrigation solutions designed to conserve water while keeping your
+                    landscape thriving.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🏗️</span>
+                <h3 class="service-title">Hardscaping</h3>
+                <p class="service-description">Beautiful patios, walkways, and retaining walls built to last and enhance
+                    your outdoor living.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🌺</span>
+                <h3 class="service-title">Garden Installation</h3>
+                <p class="service-description">Create vibrant gardens with native Texas plants that thrive in our unique
+                    climate.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="testimonial-carousel">
+            <div class="testimonial-track" id="testimonialTrack">
+                <div class="testimonial-card active">
+                    <p class="testimonial-text">"LineScape transformed our backyard into a paradise! Their attention to
+                        detail and professionalism exceeded our expectations. Highly recommend their services!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div class="author-info">
+                            <h4>John Davis</h4>
+                            <p>Austin, TX</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"After 15 years in business, they truly know Texas landscapes. Our lawn
+                        has never looked better, and their maintenance service is outstanding!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h4>Sarah Martinez</h4>
+                            <p>Houston, TX</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The team at LineScape is incredible! They designed and installed our
+                        dream garden. Professional, timely, and the results speak for themselves."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RT</div>
+                        <div class="author-info">
+                            <h4>Robert Thompson</h4>
+                            <p>Dallas, TX</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">Previous</button>
+                <button class="carousel-btn" id="nextBtn">Next</button>
+            </div>
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us">
+        <h2 class="section-title">Why Choose LineScape</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <span class="feature-number">15+</span>
+                <h3 class="feature-title">Years Experience</h3>
+                <p class="feature-description">Over a decade of transforming Texas landscapes with excellence and
+                    innovation.</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-number">500+</span>
+                <h3 class="feature-title">Happy Clients</h3>
+                <p class="feature-description">Hundreds of satisfied customers across Texas trust us with their outdoor
+                    spaces.</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-number">24/7</span>
+                <h3 class="feature-title">Emergency Service</h3>
+                <p class="feature-description">Round-the-clock support for urgent landscaping needs and storm damage.
+                </p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-number">100%</span>
+                <h3 class="feature-title">Satisfaction</h3>
+                <p class="feature-description">We guarantee our work and ensure every client is completely satisfied.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About LineScape</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Crafting Beautiful Landscapes Since 2009</h3>
+                <p>LineScape has been the premier landscaping company in Texas for over 15 years. Our journey began with
+                    a simple mission: to transform outdoor spaces into breathtaking landscapes that enhance both beauty
+                    and functionality.</p>
+                <p>We understand the unique challenges of Texas climate and terrain, which is why we specialize in
+                    sustainable, drought-resistant landscaping solutions that thrive in our environment while conserving
+                    precious resources.</p>
+                <p>Our team of certified professionals brings creativity, expertise, and dedication to every project,
+                    whether it's a residential garden or a large commercial property.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Team Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Projects Done</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Awards Won</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Texas Locations</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="image-container">
+                    <div class="image-placeholder">
+                        🌿 LineScape<br>
+                        Transforming Texas<br>
+                        Since 2009
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div class="contact-text">
+                        <h4>Location</h4>
+                        <p>Austin, Houston & Dallas, Texas</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div class="contact-text">
+                        <h4>Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <p>info@linescape.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">⏰</span>
+                    <div class="contact-text">
+                        <h4>Working Hours</h4>
+                        <p>Mon-Sat: 7AM - 6PM</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required autocomplete="off"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">f</a>
+                <a href="#" class="social-link">t</a>
+                <a href="#" class="social-link">i</a>
+                <a href="#" class="social-link">in</a>
+            </div>
+            <p class="footer-text">
+                © 2010-2025 <span>LineScape</span>. All rights reserved. | Transforming Texas for 15+ Years
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
